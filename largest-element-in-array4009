@@ -1,0 +1,18 @@
+class Solution {
+  public:
+    int largest(vector<int> &arr) {
+       
+       int n=arr.size();
+       int maxi=INT_MIN;
+       int i=0;
+       while(n>0){
+           if(arr[i]>maxi){
+               maxi=arr[i];
+               
+           }
+           i++;
+           n--;
+       }
+       return maxi; 
+    }
+};
